@@ -1,4 +1,4 @@
-#To print the primary diagonal elements of a 2D array in Java,Sum and product of primary diagonal elements of a 2D array in Java, you can follow the steps below:
+//To print the primary diagonal elements of a 2D array in Java,Sum and product of primary diagonal elements of a 2D array in Java, you can follow the steps below:
 import java.util.Scanner;
 public class primarydiagonalin2d {
     public static void main(String[] args) {
